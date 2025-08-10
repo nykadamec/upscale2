@@ -1,4 +1,0 @@
-{"kind":"session","file":"BC7A2DE5-DC1E-427B-ACEF-2713E2E86576.jpeg","scale":2,"model":"esrgan-thick","patchSize":128,"padding":1,"tiles":1,"inputSize":{"w":832,"h":1022},"outW":1664,"outH":2044}
-{"kind":"tile-pre","amount":0.015873015873015872,"preOrigin":[0,0],"preSize":[128,128],"scale":2,"x":0,"y":0,"w":252,"h":252,"canvasW":1664,"canvasH":2044,"row":0,"col":0}
-{"kind":"tile-pre","amount":0.031746031746031744,"preOrigin":[0,126],"preSize":[128,128],"scale":2,"x":252,"y":0,"w":252,"h":252,"canvasW":1664,"canvasH":2044,"row":0,"col":1}
-{"kind":"tile-pre","amount":0.047619047619047616,"preOrigin":[0,252],"preSize":[128,128],"scale":2,"x":504,"y":0,"w":252,"h":252,"canvasW":1664,"canvasH":2044,"row":0,"col":2}

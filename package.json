@@ -4,19 +4,27 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack --turbo",
+    "dev:lan": "next dev -H 0.0.0.0 -p 3000",
     "dev2": "next build && next start",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "logs:analyze": "node scripts/analyze-logs.js",
+    "logs:report": "node scripts/generate-report.js",
+    "logs:compare": "node scripts/analyze-logs.js --compare",
+    "logs:formats": "node scripts/analyze-logs.js --formats"
   },
   "dependencies": {
     "@tensorflow/tfjs": "^4.11.0",
     "@tensorflow/tfjs-backend-webgl": "~4.11.0",
+    "@tensorflow/tfjs-backend-wasm": "~4.11.0",
+    "@tensorflow/tfjs-backend-webgpu": "~4.11.0",
     "@upscalerjs/default-model": "1.0.0-beta.17",
     "@upscalerjs/esrgan-medium": "1.0.0-beta.13",
     "@upscalerjs/esrgan-slim": "1.0.0-beta.12",
     "@upscalerjs/esrgan-thick": "1.0.0-beta.16",
-    "next": "15.4.6",
+    "heic2any": "^0.0.4",
+    "next": "15.4.2-canary.35",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "upscaler": "1.0.0-beta.19"

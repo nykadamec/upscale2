@@ -14,7 +14,7 @@ export async function POST(req: NextRequest) {
     const data = entries.map((e) => e + "\n").join("");
     await fs.appendFile(filePath, data, "utf-8");
     return new Response("ok", { status: 200 });
-  } catch (e) {
+  } catch {
     return new Response("error", { status: 500 });
   }
 }
